@@ -1,10 +1,15 @@
-# 📄 Document question answering template
+# Document Question Answering
 
-A simple Streamlit app that answers questions about an uploaded document via OpenAI's GPT-3.5.
+This Streamlit template lets a reader upload a document and ask questions about its contents using an OpenAI model.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://document-question-answering-template.streamlit.app/)
+Use a synthetic document for a first run. Review the model request in the application before uploading private material.
 
-### How to run it on your own machine
+## Start here
+
+- [streamlit_app.py](streamlit_app.py)
+- [requirements.txt](requirements.txt)
+
+## Run locally
 
 1. Install the requirements
 
@@ -17,3 +22,7 @@ A simple Streamlit app that answers questions about an uploaded document via Ope
    ```
    $ streamlit run streamlit_app.py
    ```
+
+## License
+
+See the [repository license](LICENSE).
